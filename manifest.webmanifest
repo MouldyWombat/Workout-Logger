@@ -1,7 +1,6 @@
 {
   "name": "Workout Logger",
   "short_name": "Workout Log",
-  "description": "Offline workout logging",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
